@@ -11,3 +11,4 @@ Key collection and usage: Keys are picked up automatically when the player chara
 4. Design consideration: planning was done before any coding started. This was to make sure the treasure hunter quest game had a strong foundation and to avoid problems like messy, code or slow performance.The focus was on modularity, meaning the code is split into separate independent sections.
 Encapsulation: This meaning keeping internal data hidden.
 Polymorphism: This allows different objects to use the same method names .
+CLASS DIAGRAM BREAKDOWN 
