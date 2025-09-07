@@ -4,7 +4,7 @@ author: "COM4008 Programming Concepts - CW1: Group Project"
 output: github_document
 ---
 
-# Treasure Hunter Quest: 2D Game Development Report  
+# Treasure Hunter Quest: 2D Game Development report 
 *COM4008 Programming Concepts – CW1: Group Project*
 
 ---
